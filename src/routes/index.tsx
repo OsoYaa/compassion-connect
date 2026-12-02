@@ -42,7 +42,7 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Brandon Forever 22 Legacy: A Legacy of Hope" },
+      { title: "Brandon Forever 22 Legacy" },
       { name: "description", content: "Discover the humanitarian mission, human stories, and community activities of Brandon Forever 22 Legacy." },
       { property: "og:title", content: "Brandon Forever 22 Legacy: A Legacy of Hope" },
       { property: "og:description", content: "Human stories, community support, and a humanitarian legacy that continues." },

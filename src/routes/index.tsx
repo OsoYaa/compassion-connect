@@ -42,9 +42,9 @@ import { Button } from "@/components/ui/button";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Brandon Forever 22 Legacy — A Legacy of Hope" },
+      { title: "Brandon Forever 22 Legacy: A Legacy of Hope" },
       { name: "description", content: "Discover the humanitarian mission, human stories, and community activities of Brandon Forever 22 Legacy." },
-      { property: "og:title", content: "Brandon Forever 22 Legacy — A Legacy of Hope" },
+      { property: "og:title", content: "Brandon Forever 22 Legacy: A Legacy of Hope" },
       { property: "og:description", content: "Human stories, community support, and a humanitarian legacy that continues." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
@@ -145,7 +145,7 @@ function VideoCategory({ title, videos }: { title: string; videos: string[] }) {
 
       {/* Featured video */}
       <div className="mt-6">
-        <VideoEmbed id={featured ?? ""} title={`${title} — ${t("cases.featured")}`} />
+        <VideoEmbed id={featured ?? ""} title={`${title}: ${t("cases.featured")}`} />
       </div>
 
       {previous.length > 0 && (

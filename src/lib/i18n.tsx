@@ -36,7 +36,7 @@ const en: Dict = {
   "events.seeLess": "Show less",
   "events.readMore": "Read article",
   "events.close": "Close",
-  "events.past.body": "On June 25, 2026, the organization 'Brandon Forever 22 Legacy' held its founding meeting. This meeting marked a historic day and the first step of a shared journey to realize a grand and hopeful vision.\n\nThese are the foundations of a legacy that will live through concrete deeds, commitment, and the unconditional love of the community.\n\n'Brandon Forever 22 Legacy' is an organization with a deep humanitarian mission, built on human stories.\n\nThis organization is not merely an institution; it was born from life itself.\n\nIt is the extraordinary story of two parents who lost their only son, Brandon, at the age of 22. Facing fierce waves and the deepest pain, they did not let themselves drown. Instead, they chose to build a lifeboat — for themselves and for anyone else in need.\n\nBrandon's memory lives where there is hope, help, and human solidarity. It is the legacy that continues...\n\nThe founding meeting on June 25, which was held at 19:00 at the 'Xheko Imperial' premises, marked the beginning of this legacy and invited all those who believe in the power of solidarity to become part of this humanitarian mission.",
+  "events.past.body": "On June 25, 2026, the organization 'Brandon Forever 22 Legacy' held its founding meeting. This meeting marked a historic day and the first step of a shared journey to realize a grand and hopeful vision.\n\nThese are the foundations of a legacy that will live through concrete deeds, commitment, and the unconditional love of the community.\n\n'Brandon Forever 22 Legacy' is an organization with a deep humanitarian mission, built on human stories.\n\nThis organization is not merely an institution; it was born from life itself.\n\nIt is the extraordinary story of two parents who lost their only son, Brandon, at the age of 22. Facing fierce waves and the deepest pain, they did not let themselves drown. Instead, they chose to build a lifeboat for themselves and for anyone else in need.\n\nBrandon's memory lives where there is hope, help, and human solidarity. It is the legacy that continues...\n\nThe founding meeting on June 25, which was held at 19:00 at the 'Xheko Imperial' premises, marked the beginning of this legacy and invited all those who believe in the power of solidarity to become part of this humanitarian mission.",
   "events.featured.body": `As part of the initiative "From Love, Change Is Born", the organization "Brandon Forever 22 Legacy", in collaboration with some of the country's most prominent companies, brought support and hope to families in need.
 
 Volunteers from the organization visited 11 families across the regions of Lezhë, Durrës, Tirana, and Elbasan, distributing food packages and, above all, offering love, care, and solidarity.
@@ -189,7 +189,7 @@ With the event "Sofra – The Legacy Continues", the "Brandon Forever 22 Legacy"
   "form.message": "Message",
   "form.howHelp": "How can you help?",
   "form.submit": "Submit",
-  "form.thanks": "Thank you — your message has been received.",
+  "form.thanks": "Thank you. Your message has been received.",
   "form.requiredNote": "Fields marked with * are required.",
 
   "form.volName": "First & Last Name",
@@ -404,7 +404,7 @@ Me aktivitetin "Sofra – Trashëgimia Vazhdon", Qendra "Brandon Forever 22 Lega
   "form.message": "Mesazhi",
   "form.howHelp": "Si mund të ndihmoni?",
   "form.submit": "Dërgo",
-  "form.thanks": "Faleminderit — mesazhi juaj u pranua.",
+  "form.thanks": "Faleminderit, mesazhi juaj u pranua.",
   "form.requiredNote": "Fushat me * janë të detyrueshme.",
 
   "form.volName": "Emër & Mbiemër",

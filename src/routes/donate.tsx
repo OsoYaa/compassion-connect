@@ -9,9 +9,9 @@ import { useT } from "@/lib/i18n";
 export const Route = createFileRoute("/donate")({
   head: () => ({
     meta: [
-      { title: "Donate — Brandon Forever 22 Legacy" },
+      { title: "Donate: Brandon Forever 22 Legacy" },
       { name: "description", content: "Support Brandon Forever 22 Legacy with a bank transfer in LEK or EUR. Find our Intesa Sanpaolo Bank Albania account details." },
-      { property: "og:title", content: "Donate — Brandon Forever 22 Legacy" },
+      { property: "og:title", content: "Donate: Brandon Forever 22 Legacy" },
       { property: "og:description", content: "Make a donation by bank transfer in LEK or EUR to support Brandon Forever 22 Legacy." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

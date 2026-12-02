@@ -70,7 +70,7 @@ export const Route = createFileRoute("/api/public/send-contact")({
                   (r) => `
                 <tr>
                   <td style="padding:8px 12px; border:1px solid #e5e5e5; background:#fafafa; font-weight:bold; vertical-align:top;">${esc(r.label)}</td>
-                  <td style="padding:8px 12px; border:1px solid #e5e5e5; white-space:pre-wrap;">${esc(r.value || "—")}</td>
+                  <td style="padding:8px 12px; border:1px solid #e5e5e5; white-space:pre-wrap;">${esc(r.value || "-")}</td>
                 </tr>`,
                 )
                 .join("")}

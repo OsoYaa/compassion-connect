@@ -8,9 +8,9 @@ import { useT } from "@/lib/i18n";
 export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
-      { title: "Contact — Forever Brandon Legacy" },
+      { title: "Contact: Forever Brandon Legacy" },
       { name: "description", content: "Reach out for help or to volunteer." },
-      { property: "og:title", content: "Contact — Forever Brandon Legacy" },
+      { property: "og:title", content: "Contact: Forever Brandon Legacy" },
       { property: "og:description", content: "Reach out for help or to volunteer." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },

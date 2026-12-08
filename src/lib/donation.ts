@@ -10,3 +10,11 @@ export const donationDetails = {
     { currency: "EUR", iban: "AL18208110080000108012031802" },
   ],
 } as const;
+
+// People visitors can donate for. Each has its own page at /donate/<id>.
+// Add verified campaign or checkout URLs here when supplied by the organization.
+export type HumanStory = { id: string; name: string; options: { id: string; name: string; url: string | null }[] };
+export const humanStories: HumanStory[] = [
+  // Motrat Sinani and the HappyPot option were removed on request.
+  { id: "erald-muca", name: "Erald Muça", options: [{ id: "pavel-andreev", name: "Pavel Andreev", url: "https://pavelandreev.org/sq/campaign/eraldi-11-vjet-ne-kome-prinderit-e-tij-kane-nevoje-per-ne" }] },
+];

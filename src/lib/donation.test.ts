@@ -1,6 +1,6 @@
 import { describe, test } from "node:test";
 import { strict as assert } from "node:assert";
-import { donationDetails } from "./donation";
+import { donationDetails, humanStories } from "./donation";
 
 describe("Donation bank transfer details", () => {
   test("LEK transfers use the supplied IBAN", () => {
@@ -22,5 +22,16 @@ describe("Donation bank transfer details", () => {
   test("organization details match the supplied address", () => {
     assert.equal(donationDetails.organization, "Brandon Forever 22 Legacy");
     assert.equal(donationDetails.organizationAddress, "Rruga “Sulejman Delvina”, Pallati “Alsjon”, Shkalla 1, Ap.5, Tiranë");
+  });
+});
+
+describe("Human stories", () => {
+  test("Erald Muça is the only active story", () => {
+    assert.deepEqual(humanStories.map((story) => story.id), ["erald-muca"]);
+  });
+  test("Erald Muça is funded only through his Pavel Andreev campaign", () => {
+    assert.deepEqual(humanStories[0]?.options.map((option) => option.url), [
+      "https://pavelandreev.org/sq/campaign/eraldi-11-vjet-ne-kome-prinderit-e-tij-kane-nevoje-per-ne",
+    ]);
   });
 });

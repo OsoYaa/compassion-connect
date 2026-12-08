@@ -12,6 +12,7 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as ContactRouteImport } from './routes/contact'
 import { Route as DonateRouteImport } from './routes/donate'
+import { Route as DonatePersonRouteImport } from './routes/donate_.$person'
 import { Route as ApiPublicSendContactRouteImport } from './routes/api/public/send-contact'
 
 const IndexRoute = IndexRouteImport.update({
@@ -29,6 +30,11 @@ const DonateRoute = DonateRouteImport.update({
   path: '/donate',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DonatePersonRoute = DonatePersonRouteImport.update({
+  id: '/donate_/$person',
+  path: '/donate/$person',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicSendContactRoute = ApiPublicSendContactRouteImport.update({
   id: '/api/public/send-contact',
   path: '/api/public/send-contact',
@@ -39,12 +45,14 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/donate/$person': typeof DonatePersonRoute
   '/api/public/send-contact': typeof ApiPublicSendContactRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/donate/$person': typeof DonatePersonRoute
   '/api/public/send-contact': typeof ApiPublicSendContactRoute
 }
 export interface FileRoutesById {
@@ -52,20 +60,38 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/contact': typeof ContactRoute
   '/donate': typeof DonateRoute
+  '/donate_/$person': typeof DonatePersonRoute
   '/api/public/send-contact': typeof ApiPublicSendContactRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/contact' | '/donate' | '/api/public/send-contact'
+  fullPaths:
+    | '/'
+    | '/contact'
+    | '/donate'
+    | '/donate/$person'
+    | '/api/public/send-contact'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/contact' | '/donate' | '/api/public/send-contact'
-  id: '__root__' | '/' | '/contact' | '/donate' | '/api/public/send-contact'
+  to:
+    | '/'
+    | '/contact'
+    | '/donate'
+    | '/donate/$person'
+    | '/api/public/send-contact'
+  id:
+    | '__root__'
+    | '/'
+    | '/contact'
+    | '/donate'
+    | '/donate_/$person'
+    | '/api/public/send-contact'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   ContactRoute: typeof ContactRoute
   DonateRoute: typeof DonateRoute
+  DonatePersonRoute: typeof DonatePersonRoute
   ApiPublicSendContactRoute: typeof ApiPublicSendContactRoute
 }
 
@@ -92,6 +118,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof DonateRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/donate_/$person': {
+      id: '/donate_/$person'
+      path: '/donate/$person'
+      fullPath: '/donate/$person'
+      preLoaderRoute: typeof DonatePersonRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/send-contact': {
       id: '/api/public/send-contact'
       path: '/api/public/send-contact'
@@ -106,6 +139,7 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   ContactRoute: ContactRoute,
   DonateRoute: DonateRoute,
+  DonatePersonRoute: DonatePersonRoute,
   ApiPublicSendContactRoute: ApiPublicSendContactRoute,
 }
 export const routeTree = rootRouteImport
